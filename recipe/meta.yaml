@@ -3,7 +3,7 @@
 
 package:
   name: r-shinywidgets
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ebfb0a0b919a233dce6761b359a3ae120eefe15ee459c57b0c8cda16a9c71e85
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
